@@ -1,20 +1,42 @@
-👋 Hey there, I’m **Bharat Jassal**  <br>🎓 **Third Year Software Engineering Student at Queen's University** | 🛠 **Full-Stack & AI Developer**<br><br>I’m passionate about turning ideas into functional, impactful products from **AI apps** to full-stack web projects.  <br>Currently, I’m focused on training a machine learning model using a Kaggle dataset, exploring how to finetune it for real-world performance.<br><br>🔭 I’m currently working on: <br>- 💡 Developing a machine learning pipeline to achieve predictive performance on a Kaggle dataset, involving data cleaning, model selection, and hyperparameter optimization for real-world deployment.<br><br> Collaboration Interests:<br>- 🤖 AI/ML-based mobile and web apps!<br>- 🌍 Open-source projects that make a real-world difference.<br><br>🌱 I’m currently learning:<br>- Advanced machine learning techniques, including model optimization and transfer learning.<br>- Cloud based model deployment using AWS and Supabase.<br>- App development with React Native and TensorFlow.js for AI integration.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=14382E&height=170&text=Hey,%20I'm%20Bharat&fontColor=F9BE4B&fontSize=60" width="100%" alt="Hey, I'm Bharat">
+</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=800&size=26&duration=2800&pause=900&color=F47F62&center=true&vCenter=true&width=620&height=50&lines=I+wrote+an+LLM+engine+from+scratch;I'm+always+up+for+a+hackathon" alt="I wrote an LLM engine from scratch. I'm always up for a hackathon.">
+</p>
 
+👋 I'm a **third year Software Design student at Queen's University** with a minor in math. When I want to know how something works, I try to build it.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/bharat-jassal) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jassal.bharat18@gmail.com) 
+## 🔭 What I'm working on
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=TensorFlow&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=flat&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=flat&logo=angularjs&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=flat&logo=django&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat&logo=Flutter&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=flat&logo=flask&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=BharatJassal&theme=shadow_blue&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=BharatJassal&theme=shadow_blue&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=BharatJassal&theme=shadow_blue&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+🔊 **Sotto** is a speaker project with a friend. We want four people in the same room to each hear something different without headphones. It's still early.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=BharatJassal&limit=5&theme=shadow_blue&combine_all_yearly_contributions=true)
+## 🛠️ Things I've built
 
----
-[![](https://visitcount.itsvg.in/api?id=BharatJassal&icon=0&color=0)](https://visitcount.itsvg.in)
+🎼 **[Flowsheet](https://github.com/BharatJassal/Flowsheet)** turns your sheet music when you turn your head, so your hands can stay on your instrument. **[Try it here](https://flowsheet-qafn.vercel.app/)**
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+⚡ **[LLM engine](https://github.com/BharatJassal/Qwen_LLM_Inference)** runs a small Qwen model with GPU code I wrote myself. On my GTX 1080 Ti it writes 285 tokens a second, and llama.cpp gets 198.
+
+🩻 **[NephroRx](https://github.com/NephroRx/NephroRx)** turns a kidney scan into a 3D model you can spin around, and measures its volume. Three of us built it in 3 days at a hackathon.
+
+💓 **[Human Presence](https://github.com/BharatJassal/kinghacks-project)** checks if the person on a webcam is real by looking for a heartbeat and natural blinking. We made it for KingHacks 2026.
+
+## 🌱 What I'm learning
+
+How to make GPUs run faster, and how to aim sound with ultrasound.
+
+## 💻 Tech stack
+
+![Python](https://img.shields.io/badge/Python-14382E?style=for-the-badge&logo=python&logoColor=F9BE4B) ![C++](https://img.shields.io/badge/C%2B%2B-14382E?style=for-the-badge&logo=cplusplus&logoColor=F9BE4B) ![CUDA](https://img.shields.io/badge/CUDA-14382E?style=for-the-badge&logo=nvidia&logoColor=F9BE4B) ![Java](https://img.shields.io/badge/Java-14382E?style=for-the-badge&logo=openjdk&logoColor=F9BE4B) ![JavaScript](https://img.shields.io/badge/JavaScript-14382E?style=for-the-badge&logo=javascript&logoColor=F9BE4B)
+
+![PyTorch](https://img.shields.io/badge/PyTorch-14382E?style=for-the-badge&logo=pytorch&logoColor=F9BE4B) ![TensorFlow](https://img.shields.io/badge/TensorFlow-14382E?style=for-the-badge&logo=tensorflow&logoColor=F9BE4B) ![React](https://img.shields.io/badge/React-14382E?style=for-the-badge&logo=react&logoColor=F9BE4B) ![Three.js](https://img.shields.io/badge/Three.js-14382E?style=for-the-badge&logo=threedotjs&logoColor=F9BE4B) ![FastAPI](https://img.shields.io/badge/FastAPI-14382E?style=for-the-badge&logo=fastapi&logoColor=F9BE4B) ![Docker](https://img.shields.io/badge/Docker-14382E?style=for-the-badge&logo=docker&logoColor=F9BE4B) ![Linux](https://img.shields.io/badge/Linux-14382E?style=for-the-badge&logo=linux&logoColor=F9BE4B) ![Git](https://img.shields.io/badge/Git-14382E?style=for-the-badge&logo=git&logoColor=F9BE4B)
+
+## 📊 What I code in
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BharatJassal&layout=compact&langs_count=6&hide_border=true&bg_color=14382E&title_color=F9BE4B&text_color=FFF7E3&custom_title=What%20I%20write%20most" alt="My most used languages on GitHub">
+
+## 🌐 Come say hi
+
+If you need a hackathon teammate or have a weird project idea, send me a message.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-F47F62?style=for-the-badge)](https://linkedin.com/in/bharat-jassal) [![Email](https://img.shields.io/badge/Email-F47F62?style=for-the-badge)](mailto:jassal.bharat18@gmail.com) [![My website](https://img.shields.io/badge/My%20website-F47F62?style=for-the-badge)](https://bharatjassal.github.io/)
